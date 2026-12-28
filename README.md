@@ -1,163 +1,154 @@
 <div align="center">
 
-<!-- 3D WAVING HEADER BANNER -->
 <a href="https://2500031148.github.io">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:060714,70:2d1b69,100:060714&height=220&section=header&text=Praveen%20Reddy&fontSize=70&fontColor=ffffff&desc=B.Tech%20CSE%20%E2%80%A2%20Full-Stack%20%26%203D%20Web%20Architect%20%E2%80%A2%20KL%20University&descSize=16&descColor=a78bfa" alt="Praveen Reddy Header" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,55:2e1065,100:09090b&height=200&section=header&text=Praveen%20Reddy&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Data%20Analytics%20%E2%80%A2%20Python%20%E2%80%A2%20SQL%20%E2%80%A2%20Power%20BI%20%E2%80%A2%20B.Tech%20CSE%20%E2%80%9929%20%40%20KL%20University&descSize=16&descColor=c4b5fd&descAlignY=60" alt="Praveen Reddy — Data Analytics & Software Engineering" />
 </a>
 
-<!-- DYNAMIC TYPING SVG ANIMATION -->
 <a href="https://2500031148.github.io">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3400&pause=800&color=A78BFA&center=true&vCenter=true&multiline=false&width=700&height=50&lines=%F0%9F%8E%93+B.Tech+CSE+Student+%40+KL+University;%F0%9F%8C%90+Full-Stack+Web+%26+3D+WebGL+Developer;%F0%9F%9A%80+Creator+of+klmaterial+%E2%80%94+CSE+Learning+Hub;%F0%9F%93%8A+Python%2C+Data+Analytics+%26+Algorithms;%E2%9C%A8+Explore+My+Interactive+3D+Scroll+Portfolio!" alt="Praveen Reddy Roles" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=720&height=42&lines=Data+Analytics+Intern+%40+EduSkills+(Grade+'O'+%E2%80%94+100%25);Python+%7C+SQL+%7C+Power+BI+%7C+Pandas+%7C+DAX+%7C+Machine+Learning;B.Tech+CSE+%E2%80%9929+%40+KL+University+%E2%80%A2+Andhra+Pradesh%2C+India;Building+Analytics+Tools%2C+PWAs+%26+Interactive+3D+Web+Apps" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<!-- PROMINENT 3D WEB PORTFOLIO CALLOUT -->
-[![🌐 EXPERIENCE MY LIVE 3D SCROLL PORTFOLIO](https://img.shields.io/badge/🌐_EXPERIENCE_IN_3D-Launch_Interactive_Scroll_Portfolio_🚀-7c3aed?style=for-the-badge&logo=three.js&logoColor=white&labelColor=060714)](https://2500031148.github.io)
-[![🎓 KLM有问题-HUB](https://img.shields.io/badge/🎓_klmaterial-CSE_Learning_Hub_🌐-4c1d95?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=060714)](https://2500031148.github.io/klmaterial)
-
-<br/>
-
-<!-- SOCIAL & METRIC BADGES -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Praveen_Reddy-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=060714)](https://www.linkedin.com/in/praveen-reddy-37b0a6365)
-[![Email](https://img.shields.io/badge/Email-praveenreddy8942%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=060714)](mailto:praveenreddy8942@gmail.com)
-[![Profile Views](https://komarev.com/ghpvc/?username=2500031148&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS&labelColor=060714)](https://github.com/2500031148)
-[![Followers](https://img.shields.io/github/followers/2500031148?style=for-the-badge&color=a78bfa&labelColor=060714&label=FOLLOWERS)](https://github.com/2500031148?tab=followers)
+[![Portfolio](https://img.shields.io/badge/Portfolio-2500031148.github.io-7c3aed?style=for-the-badge&logo=three.js&logoColor=white&labelColor=09090b)](https://2500031148.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=09090b)](https://www.linkedin.com/in/bogasamudram-praveen-reddy-37b0a6365/)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-ea4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=09090b)](mailto:praveenreddy8942@gmail.com)
+[![Profile Views](https://komarev.com/ghpvc/?username=2500031148&style=for-the-badge&color=7c3aed&label=VIEWS&labelColor=09090b)](https://github.com/2500031148)
+[![Followers](https://img.shields.io/github/followers/2500031148?style=for-the-badge&color=a78bfa&labelColor=09090b&label=FOLLOWERS)](https://github.com/2500031148?tab=followers)
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## About
 
-```typescript
-const praveenReddy = {
-  name        : "Praveen Reddy",
-  institution : "KL University 🎓",
-  discipline  : "B.Tech — Computer Science & Engineering",
-  location    : "Andhra Pradesh, India 🇮🇳",
-  status      : "🟢 Open for Engineering Internships & Collaborative Projects",
+I am **Bogasamudram Praveen Reddy**, a 2nd-year **B.Tech Computer Science & Engineering** student at **KL University** (`Class of 2029`) focused on turning raw data into clear, actionable insights and building fast, modern web applications.
 
-  architecture: {
-    webPortfolio : "https://2500031148.github.io (Three.js 3D Scroll WebGL Experience)",
-    flagshipApp  : "https://2500031148.github.io/klmaterial (100+ CSE Modules & Roadmaps)",
-    designSystem : "Apple Liquid Glass UI (Obsidian & Electric Violet Aesthetic)"
-  },
-
-  technicalFocus: [
-    "Modern Full-Stack Engineering (HTML5, CSS3, JavaScript ES6+, React, Node.js)",
-    "3D Web Graphics & Motion (Three.js, WebGL Shaders, Canvas)",
-    "Data Structures, Algorithms & Problem Solving (C++, Python)",
-    "Data Analytics & Computational Automation (Python, Pandas, Matplotlib)"
-  ],
-
-  engineeringMotto : "Write code that speaks. Build things that matter. 💜",
-  reachMe          : "praveenreddy8942@gmail.com"
-};
-```
+- **Recent Milestone:** Completed the **8-Week Virtual Internship in Data Analytics with Python & Power BI** (EduSkills Academy · AICTE) with **100% — Grade 'O' (Outstanding)** and **30/30** in the Final Comprehensive Assessment.
+- **Core Focus:** Data Analytics, SQL & Data Modeling, Interactive Dashboards (Power BI / DAX), Machine Learning Foundations, and Modern Web Engineering.
+- **Flagship Work:** Built [`klmaterial`](https://2500031148.github.io/klmaterial), [`kl-study-hub`](https://kl-study-hub-ssa1.vercel.app), a [`3D Interactive Portfolio`](https://2500031148.github.io), and Python analytics tools.
+- **Open To:** Data Analytics / Data Science internships, collaborative projects, and open-source contributions.
 
 ---
 
-## 🛠️ Tech Stack & Engineering Arsenal
+## Experience
 
-### 🔤 Core Programming Languages
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,cpp,c,java,html,css&theme=dark&perline=8" alt="Programming Languages" />
-</div>
+### Data Analytics Intern (Python & Power BI) — EduSkills Academy
+**Virtual / Remote** · *Nov 2026 – Dec 2026 (Cohort 20: Nov 2026 – Jan 2027)* · *Endorsed by AICTE & National Internship Portal*
 
-### 🎨 Frontend & 3D Interactive Web
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=threejs,react,nextjs,tailwind,bootstrap,figma&theme=dark&perline=8" alt="Frontend & 3D" />
-</div>
+- **Performance:** **100% Overall Score — Grade 'O' (Outstanding)** | Final Comprehensive Assessment: **30/30 (100%)**
+- **Credential ID:** `4103a31efc59acd05a36` · [Verify Official Transcript ↗](https://erpapi.eduskillsfoundation.org/internship-evaluation/verify/1331869/1647143)
+- **Key Deliverables:**
+  - Data cleaning, preprocessing, and exploratory analysis using **Python** (`NumPy`, `Pandas`, `Matplotlib`, `Seaborn`)
+  - Analytical querying and transformation with **SQL** (joins, CTEs, subqueries, window functions, DML) and **Python–SQL automation**
+  - Data modeling, **DAX**, measures, time intelligence, drill-through visuals, and dashboard publishing in **Microsoft Power BI**
+  - Completed real-world **sales performance analysis**, **customer behavior segmentation**, and an **end-to-end e-commerce capstone project**
 
-### ⚙️ Backend, Databases & APIs
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mysql,mongodb,firebase,postgres&theme=dark&perline=8" alt="Backend & Databases" />
-</div>
+---
 
-### 🔧 Development Tools & DevOps
+## Certifications
+
+| Credential | Issuer | Issued | Verification |
+|:---|:---|:---:|:---:|
+| **Data Analytics with Python & Power BI** *(8-Week Virtual Internship · Grade 'O')* | EduSkills Academy (AICTE) | Dec 2026 | [Verify ↗](https://erpapi.eduskillsfoundation.org/internship-evaluation/verify/1331869/1647143) |
+| **GitHub Copilot** | Microsoft | Nov 2026 *(Exp. Nov 2028)* | `24470747DCA917D4` |
+| **Unsupervised Learning, Recommenders, Reinforcement Learning** | DeepLearning.AI · Coursera | Nov 2026 | [Verify ↗](https://coursera.org/verify/162B1KUBUVUB) |
+| **Linux Essentials** | Cisco Networking Academy | Oct 2026 | `f09cf20e-20e5-49ba-abf6-97ef113fc69e` |
+| **Introduction to Python** | Sololearn | Feb 2026 | `CC-ZPKOB0VT` |
+
+---
+
+## Technical Stack
+
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,bash,postman,vercel,netlify&theme=dark&perline=8" alt="Dev Tools" />
+
+**Data Analytics & BI**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-025E8C?style=flat-square&logo=postgresql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-Data_Modeling-1f2937?style=flat-square)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-7C3AED?style=flat-square)
+
+**Web Engineering & Platforms**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+
+**Developer Tools & Deployment**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
+
 </div>
 
 ---
 
-## 🚀 Featured Engineering Projects
+## Featured Projects
 
-<div align="center">
-
-| Project | Description | Tech Stack | Live Demo | Source Code |
-|:---|:---|:---:|:---:|:---:|
-| 🌐 **3D Interactive Portfolio** | High-performance 3D scroll portfolio featuring WebGL particle physics, 3D camera choreography & Apple Liquid Glass UI | `Three.js` `WebGL` `CSS3 3D` | [🔗 Launch 3D](https://2500031148.github.io) | [💻 Code](https://github.com/2500031148/2500031148.github.io) |
-| 🎓 **klmaterial** | Flagship CSE study portal serving 100+ subject modules, notes, syllabus roadmaps & Apple glassmorphism interface | `HTML5` `Liquid Glass` `JS` | [🔗 Visit Hub](https://2500031148.github.io/klmaterial) | [💻 Code](https://github.com/2500031148/klmaterial) |
-| ⚡ **klmaterial-advanced** | Next-gen evolution of the learning hub with modular card architecture, search indexers & dark mode | `JS ES6+` `CSS Grid` `UI v3` | [🔗 Visit Portal](https://2500031148.github.io/klmaterial-advanced) | [💻 Code](https://github.com/2500031148/klmaterial-advanced) |
-| 🎪 **College Event Management** | Interactive campus portal facilitating symposium registrations, event scheduling, and real-time updates | `HTML` `CSS` `JavaScript` | — | [💻 Code](https://github.com/2500031148/College-Event-Management-System-) |
-| 📦 **Python Inventory & Analytics** | Inventory tracking & data visualization suite utilizing Pandas and Matplotlib for automated stock intelligence | `Python 3` `Pandas` `Matplotlib` | — | [💻 Code](https://github.com/2500031148/python-project) |
-
-</div>
+| Project | Highlights | Stack | Links |
+|:---|:---|:---:|:---:|
+| **KL Material — CSE Learning Hub** | Comprehensive CSE study hub with notes, subject modules, roadmaps, and responsive glassmorphism UI | `HTML5` `CSS3` `JavaScript` | [Live ↗](https://2500031148.github.io/klmaterial) · [Code](https://github.com/2500031148/klmaterial) |
+| **KL Study Hub** | TypeScript-powered study hub application deployed on Vercel for streamlined academic workflows | `TypeScript` `Vercel` | [Live ↗](https://kl-study-hub-ssa1.vercel.app) · [Code](https://github.com/2500031148/kl-study-hub) |
+| **3D Interactive Portfolio** | Scroll-driven 3D WebGL portfolio featuring particle physics, camera choreography, and modern dark UI | `Three.js` `WebGL` `CSS3` | [Live ↗](https://2500031148.github.io) · [Code](https://github.com/2500031148/2500031148.github.io) |
+| **Python Inventory & Analytics** | CSV-driven inventory tracking, EDA, and visual reporting suite for data-backed stock insights | `Python` `Pandas` `NumPy` `Matplotlib` | [Code](https://github.com/2500031148/python-project) |
+| **Quiz Builder** | Interactive quiz creation and assessment web app built with modular JavaScript | `JavaScript` `HTML` `CSS` | [Code](https://github.com/2500031148/quiz-builder) |
+| **College Event Management** | Campus event portal for scheduling, registrations, and symposium coordination | `HTML` `CSS` `JavaScript` | [Code](https://github.com/2500031148/College-Event-Management-System-) |
 
 ---
 
-## 📊 Live GitHub Metrics
+## GitHub Analytics
 
 <div align="center">
 
-<img height="185em" src="https://github-readme-stats.vercel.app/api?username=2500031148&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=060714&title_color=a78bfa&icon_color=7c3aed&text_color=e0d7ff" alt="Praveen Reddy's GitHub Stats" />
-<img height="185em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=2500031148&layout=compact&theme=midnight-purple&hide_border=true&bg_color=060714&title_color=a78bfa&text_color=e0d7ff&langs_count=8" alt="Top Languages" />
+<img height="175em" src="https://github-readme-stats.vercel.app/api?username=2500031148&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=09090b&title_color=a78bfa&icon_color=7c3aed&text_color=e4e4e7&include_all_commits=true" alt="GitHub Stats" />
+<img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=2500031148&layout=compact&theme=midnight-purple&hide_border=true&bg_color=09090b&title_color=a78bfa&text_color=e4e4e7&langs_count=6" alt="Top Languages" />
 
 <br/><br/>
 
-<img width="85%" src="https://github-readme-streak-stats.herokuapp.com?user=2500031148&theme=midnight-purple&hide_border=true&background=060714&stroke=7c3aed&ring=a78bfa&fire=f472b6&currStreakLabel=a78bfa&sideLabels=e0d7ff&dates=a78bfa&currStreakNum=e0d7ff&sideNums=e0d7ff" alt="GitHub Streak" />
+<img width="75%" src="https://github-readme-streak-stats.herokuapp.com?user=2500031148&theme=midnight-purple&hide_border=true&background=09090b&stroke=2e1065&ring=a78bfa&fire=a78bfa&currStreakLabel=c4b5fd&sideLabels=e4e4e7&dates=a1a1aa&currStreakNum=ffffff&sideNums=ffffff" alt="GitHub Streak" />
 
 </div>
 
 ---
 
-## 🏆 GitHub Trophies
+## 2026–2027 Roadmap
 
-<div align="center">
-
-[![Trophies](https://github-profile-trophy.vercel.app/?username=2500031148&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=7)](https://github.com/2500031148)
-
-</div>
-
----
-
-## 🎯 2024–2025 Engineering Roadmap
-
-```
-═══════════════════════════════════════════════════════════════════════════
-                    PRAVEEN REDDY — MILESTONE TRAJECTORY
-═══════════════════════════════════════════════════════════════════════════
- [✓] COMPLETED  : Architected klmaterial v3 with Apple Liquid Glass UI
- [✓] COMPLETED  : Deployed College Event Management campus application
- [✓] COMPLETED  : Launched 3D Interactive WebGL & Three.js Portfolio Website
- [⚡] ACTIVE     : Mastering Data Structures & Algorithms (Arrays → Graphs → DP)
- [⚡] ACTIVE     : Deepening React.js, Next.js & Full-Stack System Design
- [⏳] UPCOMING   : Open-source contributions to high-impact developer tooling
- [⏳] UPCOMING   : Software Engineering / Full-Stack Developer Internship
-═══════════════════════════════════════════════════════════════════════════
-```
+- [x] **EduSkills Academy Data Analytics Virtual Internship** — Completed with **100% (Grade 'O')**
+- [x] **Shipped KL Material, KL Study Hub & 3D Interactive Portfolio**
+- [x] **Earned 5 Verified Credentials** (EduSkills, Microsoft, DeepLearning.AI, Cisco, Sololearn)
+- [ ] **Publish end-to-end Data Analytics case studies** (SQL + Python + Power BI dashboards on GitHub)
+- [ ] **Advance DSA & Applied Machine Learning** toward production-grade projects
+- [ ] **Contribute to open-source analytics & developer tools**
 
 ---
 
-## 📬 Let's Connect & Collaborate
+## Connect
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_on_LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=060714)](https://www.linkedin.com/in/praveen-reddy-37b0a6365)
-[![Email](https://img.shields.io/badge/Email-praveenreddy8942%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=060714)](mailto:praveenreddy8942@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-2500031148-7c3aed?style=for-the-badge&logo=github&logoColor=white&labelColor=060714)](https://github.com/2500031148)
-[![3D Portfolio](https://img.shields.io/badge/3D_Portfolio-2500031148.github.io-38bdf8?style=for-the-badge&logo=three.js&logoColor=white&labelColor=060714)](https://2500031148.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Bogasamudram_Praveen_Reddy-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=09090b)](https://www.linkedin.com/in/bogasamudram-praveen-reddy-37b0a6365/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-2500031148.github.io-7c3aed?style=for-the-badge&logo=three.js&logoColor=white&labelColor=09090b)](https://2500031148.github.io)
+[![Email](https://img.shields.io/badge/Email-praveenreddy8942%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=09090b)](mailto:praveenreddy8942@gmail.com)
 
 <br/>
 
-<a href="https://2500031148.github.io">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:060714,70:2d1b69,100:060714&height=130&section=footer&fontColor=a78bfa&fontSize=16" alt="Footer Wave" />
-</a>
-
-*"Code is poetry. Make it beautiful. 💜"*
-
-⭐ **If you find my projects helpful, don't forget to star the repositories!** ⭐
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,55:2e1065,100:09090b&height=110&section=footer" alt="Footer Wave" />
 
 </div>
