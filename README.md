@@ -117,12 +117,12 @@ I am **Bogasamudram Praveen Reddy**, a 2nd-year **B.Tech Computer Science & Engi
 
 <div align="center">
 
-<img height="175em" src="https://github-readme-stats.vercel.app/api?username=2500031148&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=09090b&title_color=a78bfa&icon_color=7c3aed&text_color=e4e4e7&include_all_commits=true" alt="GitHub Stats" />
-<img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=2500031148&layout=compact&theme=midnight-purple&hide_border=true&bg_color=09090b&title_color=a78bfa&text_color=e4e4e7&langs_count=6" alt="Top Languages" />
+<img height="175em" src="https://github-stats-extended.vercel.app/api?username=2500031148&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=09090b&title_color=a78bfa&icon_color=7c3aed&text_color=e4e4e7&include_all_commits=true" alt="GitHub Stats" />
+<img height="175em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=2500031148&layout=compact&theme=midnight-purple&hide_border=true&bg_color=09090b&title_color=a78bfa&text_color=e4e4e7&langs_count=6" alt="Top Languages" />
 
 <br/><br/>
 
-<img width="75%" src="https://github-readme-streak-stats.herokuapp.com?user=2500031148&theme=midnight-purple&hide_border=true&background=09090b&stroke=2e1065&ring=a78bfa&fire=a78bfa&currStreakLabel=c4b5fd&sideLabels=e4e4e7&dates=a1a1aa&currStreakNum=ffffff&sideNums=ffffff" alt="GitHub Streak" />
+<img width="75%" src="https://github-readme-streak-stats.herokuapp.com?user=2500031148&theme=midnight-purple&hide_border=true&background=09090b&stroke=2e1065&ring=a78bfa&fire=a78bfa&currStreakLabel=c4b5fd&sideLabels=e4e4e7&dates=a1a1aa&currStreakNum=ffffff&sideNums=ffffff&disable_animations=true" alt="GitHub Streak" />
 
 </div>
 
