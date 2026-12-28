@@ -10,7 +10,7 @@
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-2500031148.github.io-7c3aed?style=for-the-badge&logo=three.js&logoColor=white&labelColor=09090b)](https://2500031148.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Praveen_Reddy-7c3aed?style=for-the-badge&logo=three.js&logoColor=white&labelColor=09090b)](https://2500031148.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=09090b)](https://www.linkedin.com/in/bogasamudram-praveen-reddy-37b0a6365/)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-ea4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=09090b)](mailto:praveenreddy8942@gmail.com)
 [![Profile Views](https://komarev.com/ghpvc/?username=2500031148&style=for-the-badge&color=7c3aed&label=VIEWS&labelColor=09090b)](https://github.com/2500031148)
@@ -144,7 +144,7 @@ I am **Bogasamudram Praveen Reddy**, a 2nd-year **B.Tech Computer Science & Engi
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Bogasamudram_Praveen_Reddy-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=09090b)](https://www.linkedin.com/in/bogasamudram-praveen-reddy-37b0a6365/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-2500031148.github.io-7c3aed?style=for-the-badge&logo=three.js&logoColor=white&labelColor=09090b)](https://2500031148.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Praveen_Reddy-7c3aed?style=for-the-badge&logo=three.js&logoColor=white&labelColor=09090b)](https://2500031148.github.io)
 [![Email](https://img.shields.io/badge/Email-praveenreddy8942%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=09090b)](mailto:praveenreddy8942@gmail.com)
 
 <br/>
